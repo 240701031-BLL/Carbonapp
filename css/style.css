@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+min-height:100vh;
+overflow-x:hidden;
+color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+position:fixed;
+left:0;
+top:0;
+width:260px;
+height:100vh;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+padding:30px 20px;
+border-right:1px solid rgba(255,255,255,0.1);
+z-index:999;
+}
+
+.logo{
+font-size:34px;
+font-weight:700;
+margin-bottom:40px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar ul li{
+margin-bottom:15px;
+}
+
+.sidebar ul li a{
+display:block;
+padding:15px;
+border-radius:14px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.sidebar ul li a:hover{
+background:rgba(255,255,255,0.12);
+transform:translateX(5px);
+}
+
+/* MAIN */
+
+.main-content{
+margin-left:280px;
+padding:35px;
+}
+
+/* TOPBAR */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:30px;
+}
+
+.avatar{
+width:50px;
+height:50px;
+border-radius:50%;
+background:#38ef7d;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+color:#000;
+}
+
+/* GLASS CARD */
+
+.glass-card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border-radius:24px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* FORM */
+
+.form-control{
+background:rgba(255,255,255,0.1);
+border:none;
+border-radius:14px;
+padding:14px;
+color:white;
+}
+
+.form-control::placeholder{
+color:#ddd;
+}
+
+.form-control:focus{
+background:rgba(255,255,255,0.15);
+box-shadow:none;
+border:1px solid #38ef7d;
+color:white;
+}
+
+/* BUTTON */
+
+.btn-green{
+background:linear-gradient(135deg,#00c853,#64dd17);
+border:none;
+border-radius:14px;
+padding:14px;
+color:white;
+font-weight:600;
+width:100%;
+transition:0.3s;
+}
+
+.btn-green:hover{
+transform:scale(1.02);
+}
+
+/* LOGIN REGISTER */
+
+.auth-page{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+
+.auth-card{
+width:450px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+padding:40px;
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.auth-title{
+text-align:center;
+font-size:40px;
+font-weight:700;
+margin-bottom:30px;
+}
+
+.auth-footer{
+margin-top:20px;
+text-align:center;
+}
+
+.auth-footer a{
+color:#64dd17;
+text-decoration:none;
+}
+
+/* TABLE */
+
+.table{
+color:white;
+}
+
+.table tr td,
+.table tr th{
+background:transparent !important;
+color:white !important;
+}
